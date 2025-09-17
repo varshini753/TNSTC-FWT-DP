@@ -1,0 +1,73 @@
+:root {
+
+  --bg: #0f1724;
+
+  --accent: #ff7aa2;
+
+  --muted: #94a3b8;
+
+}
+
+body {
+
+  margin: 0;
+
+  font-family: Inter, sans-serif;
+
+  background: linear-gradient(180deg,#071024 0%, #071835 100%);
+
+  color: #e6eef8;
+
+}
+
+.container { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+
+.nav { position: sticky; top: 0; backdrop-filter: blur(6px); }
+
+.nav-inner { display: flex; justify-content: space-between; align-items: center; }
+
+nav a { margin-left: 1rem; color: var(--muted); text-decoration: none; }
+
+nav a.cta { background: var(--accent); padding: 0.4rem 0.8rem; border-radius: 8px; color: #061126; }
+
+.hamburger { display: none; background: none; border: 0; color: var(--muted); font-size: 1.2rem; }
+
+.hero { padding: 4rem 0; text-align: center; }
+
+.accent { color: var(--accent); }
+
+.btn { background: var(--accent); padding: 0.5rem 1rem; border-radius: 8px; color: #061126; text-decoration: none; }
+
+.btn.ghost { background: transparent; border: 1px solid #fff2; color: var(--muted); }
+
+.section { padding: 3rem 0; }
+
+.section-title { font-size: 1.4rem; margin-bottom: 1rem; }
+
+.project-card { background: #0b1220; padding: 1rem; border-radius: 10px; transition: transform .3s; }
+
+.project-card:hover { transform: translateY(-5px); }
+
+form input, form textarea {
+
+  width: 100%; padding: 0.6rem; border-radius: 8px; border: 1px solid #fff2;
+
+  background: transparent; color: inherit; margin-bottom: 1rem;
+
+}
+
+.footer { text-align: center; padding: 1rem; color: var(--muted); }
+
+/* Simple reveal animation */
+
+.reveal { opacity: 0; transform: translateY(15px); transition: 0.6s ease; }
+
+.reveal.in { opacity: 1; transform: none; }
+
+@media(max-width: 768px) {
+
+  .hamburger { display: block; }
+
+  nav { display: none; }
+
+}
